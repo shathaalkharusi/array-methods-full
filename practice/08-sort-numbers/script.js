@@ -13,3 +13,8 @@
 const scores = [70, 9, 100, 25];
 
 // your code
+const ascending=scores.slice().sort((a, b)=> a-b);
+const descending =scores.slice().sort((a,b) => b-a);
+console.log(ascending);
+console.log(descending);
+console.log(scores);

@@ -16,3 +16,16 @@ const users = [
 ];
 
 // your code
+const result = users.reduce((acc, user) => {
+
+  if (acc[user.city]) {
+    acc[user.city] += 1;
+  } else {
+    acc[user.city] = 1;
+  }
+
+  return acc;
+
+}, {});
+
+console.log(result);

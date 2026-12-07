@@ -18,3 +18,12 @@ const products = [
 ];
 
 // your code
+const sortedProducts = products.slice().sort((a, b) => {
+  return a.price - b.price;
+});
+const productNames = sortedProducts.map(product => product.name);
+
+console.log(productNames);
+
+console.log(products[0].name);
+

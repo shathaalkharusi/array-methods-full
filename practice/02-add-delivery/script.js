@@ -16,3 +16,7 @@ const products = [
 ];
 
 // your code
+
+const addDelivery=products.map((product)=>product.price + 2);
+console.log(addDelivery);
+console.log(products[0].price);

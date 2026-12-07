@@ -15,3 +15,5 @@ const users = [
 ];
 
 // your code
+const userLabels=users.map((user)=> `${user.name} (${user.age})`);
+console.log(userLabels);
